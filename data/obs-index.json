@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "2b59d116d3905182fe575d5ec9aaa2fbf216a520",
+      "short_sha": "2b59d116",
+      "subject": "docs(blog): what's new in Hindsight Coding Agents 0.9.0 (#7009)",
+      "author": "Nicolò Boschi",
+      "author_date": "2026-11-30T17:38:44+01:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/2b59d116d3905182fe575d5ec9aaa2fbf216a520",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7009",
+      "run_url": "https://github.com/vectorize-io/hindsight/actions/runs/46587247775",
+      "data_file": "data/obs/20261201T062900Z-2b59d116.json",
+      "timestamp": "2026-12-01T06:28:56.417994+00:00",
+      "overall_duplication_rate": 0.035545023696682464,
+      "total_observations": 422
+    },
+    {
       "sha": "c828c7e41527d0c4916cac0ba2b56334fed4a79d",
       "short_sha": "c828c7e4",
       "subject": "fix(deps): raise av floor to 18.1.1, PyPI yanked 18.1.0 (double free decoding audio) (#7014)",
@@ -2563,5 +2577,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-11-30T06:27:05Z"
+  "updated_at": "2026-12-01T06:29:01Z"
 }

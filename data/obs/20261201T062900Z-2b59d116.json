@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-12-01T06:28:56.417994+00:00",
+  "overall_duplication_rate": 0.035545023696682464,
+  "duplication_threshold": 0.97,
+  "total_observations": 422,
+  "config": {
+    "llm_provider": "vertexai",
+    "llm_model": "google/gemini-2.5-flash-lite",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "near_thresholds": [
+      0.97,
+      0.92
+    ],
+    "fraction": 1.0
+  },
+  "documents": [
+    {
+      "name": "hermes_session_2026-05-15_en.txt",
+      "facts": 1683,
+      "facts_consolidated": 1683,
+      "facts_covered": 1647,
+      "facts_skipped": 36,
+      "observations": 422,
+      "avg_sources_per_obs": 5.0,
+      "exact_duplicate_groups": 12,
+      "exact_redundant": 13,
+      "near": [
+        {
+          "threshold": 0.97,
+          "duplicate_clusters": 14,
+          "redundant_observations": 15,
+          "duplication_rate": 0.035545023696682464
+        },
+        {
+          "threshold": 0.92,
+          "duplicate_clusters": 50,
+          "redundant_observations": 55,
+          "duplication_rate": 0.13033175355450238
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "total_observations": 422,
+    "total_exact_redundant": 13,
+    "overall_duplication_rate": 0.035545023696682464,
+    "overall_exact_rate": 0.030805687203791468,
+    "by_threshold": {
+      "0.97": {
+        "redundant_observations": 15
+      },
+      "0.92": {
+        "redundant_observations": 55
+      }
+    }
+  },
+  "commit": {
+    "sha": "2b59d116d3905182fe575d5ec9aaa2fbf216a520",
+    "short_sha": "2b59d116",
+    "subject": "docs(blog): what's new in Hindsight Coding Agents 0.9.0 (#7009)",
+    "author": "Nicolò Boschi",
+    "author_date": "2026-11-30T17:38:44+01:00",
+    "url": "https://github.com/vectorize-io/hindsight/commit/2b59d116d3905182fe575d5ec9aaa2fbf216a520",
+    "pr_number": 7009,
+    "pr_url": "https://github.com/vectorize-io/hindsight/pull/7009"
+  },
+  "workflow_run": {
+    "id": "46587247775",
+    "url": "https://github.com/vectorize-io/hindsight/actions/runs/46587247775"
+  }
+}
