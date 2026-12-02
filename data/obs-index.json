@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "a4299d0d7db09393484aa72cdb1bf0b4a8d5daa7",
+      "short_sha": "a4299d0d",
+      "subject": "chore(deps): bump opentelemetry-api in superagent integration lockfile (#7140)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-01T16:35:58-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/a4299d0d7db09393484aa72cdb1bf0b4a8d5daa7",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7140",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/46821414776",
+      "data_file": "data/obs/20261202T063235Z-a4299d0d.json",
+      "timestamp": "2026-12-02T06:32:32.560582+00:00",
+      "overall_duplication_rate": 0.04215456674473068,
+      "total_observations": 427
+    },
+    {
       "sha": "2b59d116d3905182fe575d5ec9aaa2fbf216a520",
       "short_sha": "2b59d116",
       "subject": "docs(blog): what's new in Hindsight Coding Agents 0.9.0 (#7009)",
@@ -2577,5 +2591,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-01T06:29:01Z"
+  "updated_at": "2026-12-02T06:32:36Z"
 }
