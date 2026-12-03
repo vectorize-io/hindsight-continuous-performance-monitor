@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "368d402da3ce8bea1d0b7219e22f5719b2aac8d5",
+      "short_sha": "368d402d",
+      "subject": "perf(memories): page the memory scan by keyset, not offset (#7116) (#7183)",
+      "author": "Nicolò Boschi",
+      "author_date": "2026-12-02T18:15:37+01:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/368d402da3ce8bea1d0b7219e22f5719b2aac8d5",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7183",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/47046874977",
+      "data_file": "data/obs/20261203T063014Z-368d402d.json",
+      "timestamp": "2026-12-03T06:30:10.301729+00:00",
+      "overall_duplication_rate": 0.030226700251889168,
+      "total_observations": 397
+    },
+    {
       "sha": "a4299d0d7db09393484aa72cdb1bf0b4a8d5daa7",
       "short_sha": "a4299d0d",
       "subject": "chore(deps): bump opentelemetry-api in superagent integration lockfile (#7140)",
@@ -2591,5 +2605,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-02T06:32:36Z"
+  "updated_at": "2026-12-03T06:30:15Z"
 }
