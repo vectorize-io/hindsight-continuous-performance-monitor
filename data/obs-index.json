@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "d8d03e044ce172437dfa99079791947adc7781b4",
+      "short_sha": "d8d03e04",
+      "subject": "fix(retain): an append keeps the stored chunks and re-cuts only the last one (#7212) (#7227)",
+      "author": "Nicolò Boschi",
+      "author_date": "2026-12-03T15:40:03+01:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/d8d03e044ce172437dfa99079791947adc7781b4",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7227",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/47278048723",
+      "data_file": "data/obs/20261204T062644Z-d8d03e04.json",
+      "timestamp": "2026-12-04T06:26:39.802094+00:00",
+      "overall_duplication_rate": 0.04922279792746114,
+      "total_observations": 386
+    },
+    {
       "sha": "368d402da3ce8bea1d0b7219e22f5719b2aac8d5",
       "short_sha": "368d402d",
       "subject": "perf(memories): page the memory scan by keyset, not offset (#7116) (#7183)",
@@ -2605,5 +2619,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-03T06:30:15Z"
+  "updated_at": "2026-12-04T06:26:44Z"
 }
