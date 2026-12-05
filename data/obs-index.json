@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "42f863cd55fad35c5cc4dbeeaad2cdf2197a3a24",
+      "short_sha": "42f863cd",
+      "subject": "docs(blog): How Hindsight understands dates in 16 languages: meet hs-date-1 (#6998)",
+      "author": "Nicolò Boschi",
+      "author_date": "2026-12-04T17:25:33+01:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/42f863cd55fad35c5cc4dbeeaad2cdf2197a3a24",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/6998",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/47486739157",
+      "data_file": "data/obs/20261205T062639Z-42f863cd.json",
+      "timestamp": "2026-12-05T06:26:36.557636+00:00",
+      "overall_duplication_rate": 0.043037974683544304,
+      "total_observations": 395
+    },
+    {
       "sha": "d8d03e044ce172437dfa99079791947adc7781b4",
       "short_sha": "d8d03e04",
       "subject": "fix(retain): an append keeps the stored chunks and re-cuts only the last one (#7212) (#7227)",
@@ -2619,5 +2633,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-04T06:26:44Z"
+  "updated_at": "2026-12-05T06:26:39Z"
 }
