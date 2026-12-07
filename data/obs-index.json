@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "75a7b99b197596afaad617a876341f6ea1114f5c",
+      "short_sha": "75a7b99b",
+      "subject": "chore(deps): move coding-agents off glob 10 via scoped rimraf override (#7285)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-06T10:32:21-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/75a7b99b197596afaad617a876341f6ea1114f5c",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7285",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/47760558814",
+      "data_file": "data/obs/20261207T062920Z-75a7b99b.json",
+      "timestamp": "2026-12-07T06:29:17.055852+00:00",
+      "overall_duplication_rate": 0.03807106598984772,
+      "total_observations": 394
+    },
+    {
       "sha": "42f863cd55fad35c5cc4dbeeaad2cdf2197a3a24",
       "short_sha": "42f863cd",
       "subject": "docs(blog): How Hindsight understands dates in 16 languages: meet hs-date-1 (#6998)",
@@ -2647,5 +2661,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-06T06:27:30Z"
+  "updated_at": "2026-12-07T06:29:21Z"
 }
