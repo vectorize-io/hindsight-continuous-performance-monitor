@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "9f3ab14b8b00155e848682b25dd7a0893cac8c6d",
+      "short_sha": "9f3ab14b",
+      "subject": "perf(transfer): write a store-owned restore one document batch at a time (#7266)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-07T11:59:28-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/9f3ab14b8b00155e848682b25dd7a0893cac8c6d",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7266",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/47998746228",
+      "data_file": "data/obs/20261208T062826Z-9f3ab14b.json",
+      "timestamp": "2026-12-08T06:28:22.943690+00:00",
+      "overall_duplication_rate": 0.02127659574468085,
+      "total_observations": 376
+    },
+    {
       "sha": "75a7b99b197596afaad617a876341f6ea1114f5c",
       "short_sha": "75a7b99b",
       "subject": "chore(deps): move coding-agents off glob 10 via scoped rimraf override (#7285)",
@@ -2661,5 +2675,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-07T06:29:21Z"
+  "updated_at": "2026-12-08T06:28:27Z"
 }
