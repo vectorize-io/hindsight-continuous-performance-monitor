@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-12-09T06:27:26.103223+00:00",
+  "overall_duplication_rate": 0.026634382566585957,
+  "duplication_threshold": 0.97,
+  "total_observations": 413,
+  "config": {
+    "llm_provider": "vertexai",
+    "llm_model": "google/gemini-2.5-flash-lite",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "near_thresholds": [
+      0.97,
+      0.92
+    ],
+    "fraction": 1.0
+  },
+  "documents": [
+    {
+      "name": "hermes_session_2026-05-15_en.txt",
+      "facts": 1606,
+      "facts_consolidated": 1606,
+      "facts_covered": 1561,
+      "facts_skipped": 45,
+      "observations": 413,
+      "avg_sources_per_obs": 4.7,
+      "exact_duplicate_groups": 6,
+      "exact_redundant": 6,
+      "near": [
+        {
+          "threshold": 0.97,
+          "duplicate_clusters": 11,
+          "redundant_observations": 11,
+          "duplication_rate": 0.026634382566585957
+        },
+        {
+          "threshold": 0.92,
+          "duplicate_clusters": 33,
+          "redundant_observations": 41,
+          "duplication_rate": 0.09927360774818401
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "total_observations": 413,
+    "total_exact_redundant": 6,
+    "overall_duplication_rate": 0.026634382566585957,
+    "overall_exact_rate": 0.014527845036319613,
+    "by_threshold": {
+      "0.97": {
+        "redundant_observations": 11
+      },
+      "0.92": {
+        "redundant_observations": 41
+      }
+    }
+  },
+  "commit": {
+    "sha": "8dfee9fbc1ff8622f349103cf2f8ac75878d38b8",
+    "short_sha": "8dfee9fb",
+    "subject": "fix(reflect): offer expand only when some id has a chunk or document behind it (#7337)",
+    "author": "Nicolò Boschi",
+    "author_date": "2026-12-08T17:49:46+01:00",
+    "url": "https://github.com/vectorize-io/hindsight/commit/8dfee9fbc1ff8622f349103cf2f8ac75878d38b8",
+    "pr_number": 7337,
+    "pr_url": "https://github.com/vectorize-io/hindsight/pull/7337"
+  },
+  "workflow_run": {
+    "id": "48240417441",
+    "url": "https://github.com/hindsightai/hindsight/actions/runs/48240417441"
+  }
+}

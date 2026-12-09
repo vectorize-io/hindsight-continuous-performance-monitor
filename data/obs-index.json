@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "8dfee9fbc1ff8622f349103cf2f8ac75878d38b8",
+      "short_sha": "8dfee9fb",
+      "subject": "fix(reflect): offer expand only when some id has a chunk or document behind it (#7337)",
+      "author": "Nicolò Boschi",
+      "author_date": "2026-12-08T17:49:46+01:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/8dfee9fbc1ff8622f349103cf2f8ac75878d38b8",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7337",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/48240417441",
+      "data_file": "data/obs/20261209T062730Z-8dfee9fb.json",
+      "timestamp": "2026-12-09T06:27:26.103223+00:00",
+      "overall_duplication_rate": 0.026634382566585957,
+      "total_observations": 413
+    },
+    {
       "sha": "9f3ab14b8b00155e848682b25dd7a0893cac8c6d",
       "short_sha": "9f3ab14b",
       "subject": "perf(transfer): write a store-owned restore one document batch at a time (#7266)",
@@ -2675,5 +2689,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-08T06:28:27Z"
+  "updated_at": "2026-12-09T06:27:30Z"
 }
