@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "1c80461ed96d35b879595406b55045b8a9b3055a",
+      "short_sha": "1c80461e",
+      "subject": "docs(readme): show the trending badge recorded under the previous repo name (#7397)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-09T20:34:13-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/1c80461ed96d35b879595406b55045b8a9b3055a",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7397",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/48483998701",
+      "data_file": "data/obs/20261210T062451Z-1c80461e.json",
+      "timestamp": "2026-12-10T06:24:47.654233+00:00",
+      "overall_duplication_rate": 0.04116222760290557,
+      "total_observations": 413
+    },
+    {
       "sha": "8dfee9fbc1ff8622f349103cf2f8ac75878d38b8",
       "short_sha": "8dfee9fb",
       "subject": "fix(reflect): offer expand only when some id has a chunk or document behind it (#7337)",
@@ -2689,5 +2703,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-09T06:27:30Z"
+  "updated_at": "2026-12-10T06:24:52Z"
 }
