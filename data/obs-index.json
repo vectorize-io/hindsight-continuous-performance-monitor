@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "33f51b28e4a25d9ea31441e1427c55b41e080852",
+      "short_sha": "33f51b28",
+      "subject": "ci: AI code-review gate (WIF-authenticated) for OSS change management (#7385)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-10T19:55:45-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/33f51b28e4a25d9ea31441e1427c55b41e080852",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7385",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/48725016438",
+      "data_file": "data/obs/20261211T062910Z-33f51b28.json",
+      "timestamp": "2026-12-11T06:29:06.701874+00:00",
+      "overall_duplication_rate": 0.029345372460496615,
+      "total_observations": 443
+    },
+    {
       "sha": "1c80461ed96d35b879595406b55045b8a9b3055a",
       "short_sha": "1c80461e",
       "subject": "docs(readme): show the trending badge recorded under the previous repo name (#7397)",
@@ -2703,5 +2717,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-10T06:24:52Z"
+  "updated_at": "2026-12-11T06:29:10Z"
 }
