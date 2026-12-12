@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
+      "short_sha": "fe2a6ddb",
+      "subject": "ci(ai-review): run the gate's tooling from main, not the PR head (#7438)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-11T12:20:06-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7438",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/48939270286",
+      "data_file": "data/obs/20261212T063210Z-fe2a6ddb.json",
+      "timestamp": "2026-12-12T06:32:06.812130+00:00",
+      "overall_duplication_rate": 0.02830188679245283,
+      "total_observations": 424
+    },
+    {
       "sha": "33f51b28e4a25d9ea31441e1427c55b41e080852",
       "short_sha": "33f51b28",
       "subject": "ci: AI code-review gate (WIF-authenticated) for OSS change management (#7385)",
@@ -2717,5 +2731,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-11T06:29:10Z"
+  "updated_at": "2026-12-12T06:32:11Z"
 }
