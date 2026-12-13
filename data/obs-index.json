@@ -8,6 +8,20 @@
       "author_date": "2026-12-11T12:20:06-05:00",
       "commit_url": "https://github.com/vectorize-io/hindsight/commit/fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
       "pr_url": "https://github.com/vectorize-io/hindsight/pull/7438",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/49074501508",
+      "data_file": "data/obs/20261213T062453Z-fe2a6ddb.json",
+      "timestamp": "2026-12-13T06:24:46.083112+00:00",
+      "overall_duplication_rate": 0.022935779816513763,
+      "total_observations": 436
+    },
+    {
+      "sha": "fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
+      "short_sha": "fe2a6ddb",
+      "subject": "ci(ai-review): run the gate's tooling from main, not the PR head (#7438)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-11T12:20:06-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7438",
       "run_url": "https://github.com/hindsightai/hindsight/actions/runs/48939270286",
       "data_file": "data/obs/20261212T063210Z-fe2a6ddb.json",
       "timestamp": "2026-12-12T06:32:06.812130+00:00",
@@ -2731,5 +2745,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-12T06:32:11Z"
+  "updated_at": "2026-12-13T06:24:53Z"
 }
