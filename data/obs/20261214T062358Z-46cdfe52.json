@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-12-14T06:23:55.700876+00:00",
+  "overall_duplication_rate": 0.02708803611738149,
+  "duplication_threshold": 0.97,
+  "total_observations": 443,
+  "config": {
+    "llm_provider": "vertexai",
+    "llm_model": "google/gemini-2.5-flash-lite",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "near_thresholds": [
+      0.97,
+      0.92
+    ],
+    "fraction": 1.0
+  },
+  "documents": [
+    {
+      "name": "hermes_session_2026-05-15_en.txt",
+      "facts": 1768,
+      "facts_consolidated": 1768,
+      "facts_covered": 1687,
+      "facts_skipped": 81,
+      "observations": 443,
+      "avg_sources_per_obs": 4.4,
+      "exact_duplicate_groups": 10,
+      "exact_redundant": 10,
+      "near": [
+        {
+          "threshold": 0.97,
+          "duplicate_clusters": 12,
+          "redundant_observations": 12,
+          "duplication_rate": 0.02708803611738149
+        },
+        {
+          "threshold": 0.92,
+          "duplicate_clusters": 37,
+          "redundant_observations": 40,
+          "duplication_rate": 0.09029345372460497
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "total_observations": 443,
+    "total_exact_redundant": 10,
+    "overall_duplication_rate": 0.02708803611738149,
+    "overall_exact_rate": 0.022573363431151242,
+    "by_threshold": {
+      "0.97": {
+        "redundant_observations": 12
+      },
+      "0.92": {
+        "redundant_observations": 40
+      }
+    }
+  },
+  "commit": {
+    "sha": "46cdfe528a594c9635403a9346e24b2a05d8496a",
+    "short_sha": "46cdfe52",
+    "subject": "ci(ai-review): fix backstop false-positive, harden sys.path + verdict parsing, add tests (#7473)",
+    "author": "Chris Bartholomew",
+    "author_date": "2026-12-13T12:08:42-05:00",
+    "url": "https://github.com/vectorize-io/hindsight/commit/46cdfe528a594c9635403a9346e24b2a05d8496a",
+    "pr_number": 7473,
+    "pr_url": "https://github.com/vectorize-io/hindsight/pull/7473"
+  },
+  "workflow_run": {
+    "id": "49223789176",
+    "url": "https://github.com/hindsightai/hindsight/actions/runs/49223789176"
+  }
+}

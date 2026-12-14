@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "46cdfe528a594c9635403a9346e24b2a05d8496a",
+      "short_sha": "46cdfe52",
+      "subject": "ci(ai-review): fix backstop false-positive, harden sys.path + verdict parsing, add tests (#7473)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-13T12:08:42-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/46cdfe528a594c9635403a9346e24b2a05d8496a",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7473",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/49223789176",
+      "data_file": "data/obs/20261214T062358Z-46cdfe52.json",
+      "timestamp": "2026-12-14T06:23:55.700876+00:00",
+      "overall_duplication_rate": 0.02708803611738149,
+      "total_observations": 443
+    },
+    {
       "sha": "fe2a6ddba4b05af7a0acced50cc207bcc97ec001",
       "short_sha": "fe2a6ddb",
       "subject": "ci(ai-review): run the gate's tooling from main, not the PR head (#7438)",
@@ -2745,5 +2759,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-13T06:24:53Z"
+  "updated_at": "2026-12-14T06:23:59Z"
 }
