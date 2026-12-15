@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "0f6f5c64c610a8e04bb2248c53fc28e038eb5f15",
+      "short_sha": "0f6f5c64",
+      "subject": "feat(decision-model): Gemini Decisions API provider, for every operation (#7396) (#7540)",
+      "author": "Nicolò Boschi",
+      "author_date": "2026-12-14T20:19:06+01:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/0f6f5c64c610a8e04bb2248c53fc28e038eb5f15",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7540",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/49475675590",
+      "data_file": "data/obs/20261215T062707Z-0f6f5c64.json",
+      "timestamp": "2026-12-15T06:27:03.937353+00:00",
+      "overall_duplication_rate": 0.05139186295503212,
+      "total_observations": 467
+    },
+    {
       "sha": "46cdfe528a594c9635403a9346e24b2a05d8496a",
       "short_sha": "46cdfe52",
       "subject": "ci(ai-review): fix backstop false-positive, harden sys.path + verdict parsing, add tests (#7473)",
@@ -2759,5 +2773,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-14T06:23:59Z"
+  "updated_at": "2026-12-15T06:27:08Z"
 }
