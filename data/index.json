@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "sha": "0f6f5c64c610a8e04bb2248c53fc28e038eb5f15",
+      "short_sha": "0f6f5c64",
+      "subject": "feat(decision-model): Gemini Decisions API provider, for every operation (#7396) (#7540)",
+      "author": "Nicolò Boschi",
+      "author_date": "2026-12-14T20:19:06+01:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/0f6f5c64c610a8e04bb2248c53fc28e038eb5f15",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7540",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/49475675590",
+      "data_file": "data/20261215T062643Z-0f6f5c64.json",
+      "timestamp": "2026-12-15T06:04:45.701605+00:00",
+      "scale": "large"
+    },
+    {
       "sha": "d5b1d4282f3325116c06f76ce3e79dce5ea4e22c",
       "short_sha": "d5b1d428",
       "subject": "feat(control-plane): identify dataplane requests with a hindsight-control-plane User-Agent (#5536)",
@@ -2146,5 +2159,5 @@
       "scale": "large"
     }
   ],
-  "updated_at": "2026-10-15T06:35:13Z"
+  "updated_at": "2026-12-15T06:26:44Z"
 }
