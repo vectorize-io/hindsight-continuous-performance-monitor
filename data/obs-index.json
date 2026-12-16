@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "39803fb540f41e2ce3d6dde674acdf6329b504eb",
+      "short_sha": "39803fb5",
+      "subject": "feat(dev): isolate local checkouts — own databases and ports per worktree, optional shared local models (#7579)",
+      "author": "Nicolò Boschi",
+      "author_date": "2026-12-15T19:06:27+01:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/39803fb540f41e2ce3d6dde674acdf6329b504eb",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7579",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/49731116518",
+      "data_file": "data/obs/20261216T062755Z-39803fb5.json",
+      "timestamp": "2026-12-16T06:27:51.728718+00:00",
+      "overall_duplication_rate": 0.05092592592592592,
+      "total_observations": 432
+    },
+    {
       "sha": "0f6f5c64c610a8e04bb2248c53fc28e038eb5f15",
       "short_sha": "0f6f5c64",
       "subject": "feat(decision-model): Gemini Decisions API provider, for every operation (#7396) (#7540)",
@@ -2773,5 +2787,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-15T06:27:08Z"
+  "updated_at": "2026-12-16T06:27:55Z"
 }
