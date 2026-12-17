@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-12-17T06:26:17.495371+00:00",
+  "overall_duplication_rate": 0.041463414634146344,
+  "duplication_threshold": 0.97,
+  "total_observations": 410,
+  "config": {
+    "llm_provider": "vertexai",
+    "llm_model": "google/gemini-2.5-flash-lite",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "near_thresholds": [
+      0.97,
+      0.92
+    ],
+    "fraction": 1.0
+  },
+  "documents": [
+    {
+      "name": "hermes_session_2026-05-15_en.txt",
+      "facts": 1766,
+      "facts_consolidated": 1766,
+      "facts_covered": 1716,
+      "facts_skipped": 50,
+      "observations": 410,
+      "avg_sources_per_obs": 5.0,
+      "exact_duplicate_groups": 13,
+      "exact_redundant": 14,
+      "near": [
+        {
+          "threshold": 0.97,
+          "duplicate_clusters": 15,
+          "redundant_observations": 17,
+          "duplication_rate": 0.041463414634146344
+        },
+        {
+          "threshold": 0.92,
+          "duplicate_clusters": 37,
+          "redundant_observations": 42,
+          "duplication_rate": 0.1024390243902439
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "total_observations": 410,
+    "total_exact_redundant": 14,
+    "overall_duplication_rate": 0.041463414634146344,
+    "overall_exact_rate": 0.03414634146341464,
+    "by_threshold": {
+      "0.97": {
+        "redundant_observations": 17
+      },
+      "0.92": {
+        "redundant_observations": 42
+      }
+    }
+  },
+  "commit": {
+    "sha": "c48e03cb5a40892b520a85688cea0569a357c4c8",
+    "short_sha": "c48e03cb",
+    "subject": "docs(blog): fix OpenBot memory post slug/date to 2026-12-16 (#7593)",
+    "author": "Ben",
+    "author_date": "2026-12-16T11:43:22-05:00",
+    "url": "https://github.com/vectorize-io/hindsight/commit/c48e03cb5a40892b520a85688cea0569a357c4c8",
+    "pr_number": 7593,
+    "pr_url": "https://github.com/vectorize-io/hindsight/pull/7593"
+  },
+  "workflow_run": {
+    "id": "49988280065",
+    "url": "https://github.com/hindsightai/hindsight/actions/runs/49988280065"
+  }
+}

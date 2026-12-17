@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "c48e03cb5a40892b520a85688cea0569a357c4c8",
+      "short_sha": "c48e03cb",
+      "subject": "docs(blog): fix OpenBot memory post slug/date to 2026-12-16 (#7593)",
+      "author": "Ben",
+      "author_date": "2026-12-16T11:43:22-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/c48e03cb5a40892b520a85688cea0569a357c4c8",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7593",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/49988280065",
+      "data_file": "data/obs/20261217T062621Z-c48e03cb.json",
+      "timestamp": "2026-12-17T06:26:17.495371+00:00",
+      "overall_duplication_rate": 0.041463414634146344,
+      "total_observations": 410
+    },
+    {
       "sha": "39803fb540f41e2ce3d6dde674acdf6329b504eb",
       "short_sha": "39803fb5",
       "subject": "feat(dev): isolate local checkouts — own databases and ports per worktree, optional shared local models (#7579)",
@@ -2787,5 +2801,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-16T06:27:55Z"
+  "updated_at": "2026-12-17T06:26:21Z"
 }
