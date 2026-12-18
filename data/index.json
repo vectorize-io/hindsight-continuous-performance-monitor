@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "sha": "b671bd3c308831004f6ccb4170ce7a60bdb56094",
+      "short_sha": "b671bd3c",
+      "subject": "feat(coding-agents): apiTokenEnv to read each section's token from a named env var (#7679)",
+      "author": "Nicolò Boschi",
+      "author_date": "2026-12-17T19:54:14+01:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/b671bd3c308831004f6ccb4170ce7a60bdb56094",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7679",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/50236562486",
+      "data_file": "data/20261218T062852Z-b671bd3c.json",
+      "timestamp": "2026-12-18T06:01:40.994617+00:00",
+      "scale": "large"
+    },
+    {
       "sha": "c48e03cb5a40892b520a85688cea0569a357c4c8",
       "short_sha": "c48e03cb",
       "subject": "docs(blog): fix OpenBot memory post slug/date to 2026-12-16 (#7593)",
@@ -2185,5 +2198,5 @@
       "scale": "large"
     }
   ],
-  "updated_at": "2026-12-17T06:28:04Z"
+  "updated_at": "2026-12-18T06:28:53Z"
 }
