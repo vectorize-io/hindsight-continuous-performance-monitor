@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "8fab6bae82c5f10056434c5b014df2dbd7fc7b5c",
+      "short_sha": "8fab6bae",
+      "subject": "docs: say Hindsight is the most popular open source agent memory (#7735)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-18T19:54:58-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/8fab6bae82c5f10056434c5b014df2dbd7fc7b5c",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7735",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/50451896495",
+      "data_file": "data/obs/20261219T062756Z-8fab6bae.json",
+      "timestamp": "2026-12-19T06:27:52.374325+00:00",
+      "overall_duplication_rate": 0.05827505827505827,
+      "total_observations": 429
+    },
+    {
       "sha": "b671bd3c308831004f6ccb4170ce7a60bdb56094",
       "short_sha": "b671bd3c",
       "subject": "feat(coding-agents): apiTokenEnv to read each section's token from a named env var (#7679)",
@@ -2815,5 +2829,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-18T06:28:36Z"
+  "updated_at": "2026-12-19T06:27:57Z"
 }

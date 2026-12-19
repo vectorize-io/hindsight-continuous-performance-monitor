@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-12-19T06:27:52.374325+00:00",
+  "overall_duplication_rate": 0.05827505827505827,
+  "duplication_threshold": 0.97,
+  "total_observations": 429,
+  "config": {
+    "llm_provider": "vertexai",
+    "llm_model": "google/gemini-2.5-flash-lite",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "near_thresholds": [
+      0.97,
+      0.92
+    ],
+    "fraction": 1.0
+  },
+  "documents": [
+    {
+      "name": "hermes_session_2026-05-15_en.txt",
+      "facts": 1725,
+      "facts_consolidated": 1725,
+      "facts_covered": 1672,
+      "facts_skipped": 53,
+      "observations": 429,
+      "avg_sources_per_obs": 4.8,
+      "exact_duplicate_groups": 21,
+      "exact_redundant": 23,
+      "near": [
+        {
+          "threshold": 0.97,
+          "duplicate_clusters": 23,
+          "redundant_observations": 25,
+          "duplication_rate": 0.05827505827505827
+        },
+        {
+          "threshold": 0.92,
+          "duplicate_clusters": 56,
+          "redundant_observations": 64,
+          "duplication_rate": 0.14918414918414918
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "total_observations": 429,
+    "total_exact_redundant": 23,
+    "overall_duplication_rate": 0.05827505827505827,
+    "overall_exact_rate": 0.053613053613053616,
+    "by_threshold": {
+      "0.97": {
+        "redundant_observations": 25
+      },
+      "0.92": {
+        "redundant_observations": 64
+      }
+    }
+  },
+  "commit": {
+    "sha": "8fab6bae82c5f10056434c5b014df2dbd7fc7b5c",
+    "short_sha": "8fab6bae",
+    "subject": "docs: say Hindsight is the most popular open source agent memory (#7735)",
+    "author": "Chris Bartholomew",
+    "author_date": "2026-12-18T19:54:58-05:00",
+    "url": "https://github.com/vectorize-io/hindsight/commit/8fab6bae82c5f10056434c5b014df2dbd7fc7b5c",
+    "pr_number": 7735,
+    "pr_url": "https://github.com/vectorize-io/hindsight/pull/7735"
+  },
+  "workflow_run": {
+    "id": "50451896495",
+    "url": "https://github.com/hindsightai/hindsight/actions/runs/50451896495"
+  }
+}
