@@ -8,6 +8,19 @@
       "author_date": "2026-12-18T19:54:58-05:00",
       "commit_url": "https://github.com/vectorize-io/hindsight/commit/8fab6bae82c5f10056434c5b014df2dbd7fc7b5c",
       "pr_url": "https://github.com/vectorize-io/hindsight/pull/7735",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/50588801619",
+      "data_file": "data/20261220T062738Z-8fab6bae.json",
+      "timestamp": "2026-12-20T06:01:32.852816+00:00",
+      "scale": "large"
+    },
+    {
+      "sha": "8fab6bae82c5f10056434c5b014df2dbd7fc7b5c",
+      "short_sha": "8fab6bae",
+      "subject": "docs: say Hindsight is the most popular open source agent memory (#7735)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-18T19:54:58-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/8fab6bae82c5f10056434c5b014df2dbd7fc7b5c",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7735",
       "run_url": "https://github.com/hindsightai/hindsight/actions/runs/50451896495",
       "data_file": "data/20261219T062554Z-8fab6bae.json",
       "timestamp": "2026-12-19T06:03:55.085375+00:00",
@@ -2211,5 +2224,5 @@
       "scale": "large"
     }
   ],
-  "updated_at": "2026-12-19T06:25:55Z"
+  "updated_at": "2026-12-20T06:27:38Z"
 }
