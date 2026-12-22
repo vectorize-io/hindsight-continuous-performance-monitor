@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-12-22T06:27:56.952470+00:00",
+  "overall_duplication_rate": 0.05895196506550218,
+  "duplication_threshold": 0.97,
+  "total_observations": 458,
+  "config": {
+    "llm_provider": "vertexai",
+    "llm_model": "google/gemini-2.5-flash-lite",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "near_thresholds": [
+      0.97,
+      0.92
+    ],
+    "fraction": 1.0
+  },
+  "documents": [
+    {
+      "name": "hermes_session_2026-05-15_en.txt",
+      "facts": 1725,
+      "facts_consolidated": 1725,
+      "facts_covered": 1678,
+      "facts_skipped": 47,
+      "observations": 458,
+      "avg_sources_per_obs": 4.6,
+      "exact_duplicate_groups": 18,
+      "exact_redundant": 19,
+      "near": [
+        {
+          "threshold": 0.97,
+          "duplicate_clusters": 25,
+          "redundant_observations": 27,
+          "duplication_rate": 0.05895196506550218
+        },
+        {
+          "threshold": 0.92,
+          "duplicate_clusters": 54,
+          "redundant_observations": 62,
+          "duplication_rate": 0.13537117903930132
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "total_observations": 458,
+    "total_exact_redundant": 19,
+    "overall_duplication_rate": 0.05895196506550218,
+    "overall_exact_rate": 0.04148471615720524,
+    "by_threshold": {
+      "0.97": {
+        "redundant_observations": 27
+      },
+      "0.92": {
+        "redundant_observations": 62
+      }
+    }
+  },
+  "commit": {
+    "sha": "e37ab0a5ea7431d6c4cf9bb261182ec244af4445",
+    "short_sha": "e37ab0a5",
+    "subject": "feat(knowledge-banks): keep bookkeeping tags out of media embeddings (#7786)",
+    "author": "Chris Bartholomew",
+    "author_date": "2026-12-21T16:38:47-05:00",
+    "url": "https://github.com/vectorize-io/hindsight/commit/e37ab0a5ea7431d6c4cf9bb261182ec244af4445",
+    "pr_number": 7786,
+    "pr_url": "https://github.com/vectorize-io/hindsight/pull/7786"
+  },
+  "workflow_run": {
+    "id": "50986182027",
+    "url": "https://github.com/hindsightai/hindsight/actions/runs/50986182027"
+  }
+}

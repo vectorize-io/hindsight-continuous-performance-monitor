@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "e37ab0a5ea7431d6c4cf9bb261182ec244af4445",
+      "short_sha": "e37ab0a5",
+      "subject": "feat(knowledge-banks): keep bookkeeping tags out of media embeddings (#7786)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-21T16:38:47-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/e37ab0a5ea7431d6c4cf9bb261182ec244af4445",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7786",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/50986182027",
+      "data_file": "data/obs/20261222T062800Z-e37ab0a5.json",
+      "timestamp": "2026-12-22T06:27:56.952470+00:00",
+      "overall_duplication_rate": 0.05895196506550218,
+      "total_observations": 458
+    },
+    {
       "sha": "8fab6bae82c5f10056434c5b014df2dbd7fc7b5c",
       "short_sha": "8fab6bae",
       "subject": "docs: say Hindsight is the most popular open source agent memory (#7735)",
@@ -2857,5 +2871,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-21T06:23:54Z"
+  "updated_at": "2026-12-22T06:28:01Z"
 }
