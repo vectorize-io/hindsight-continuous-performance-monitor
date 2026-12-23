@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "sha": "605f5a9b51ca84a01efe8785b1323ee8170b7ba4",
+      "short_sha": "605f5a9b",
+      "subject": "release(hermes): v2.1.3",
+      "author": "Nicolò Boschi",
+      "author_date": "2026-12-22T23:18:57+01:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/605f5a9b51ca84a01efe8785b1323ee8170b7ba4",
+      "pr_url": null,
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/51261541169",
+      "data_file": "data/20261223T062017Z-605f5a9b.json",
+      "timestamp": "2026-12-23T06:03:43.747627+00:00",
+      "scale": "large"
+    },
+    {
       "sha": "e37ab0a5ea7431d6c4cf9bb261182ec244af4445",
       "short_sha": "e37ab0a5",
       "subject": "feat(knowledge-banks): keep bookkeeping tags out of media embeddings (#7786)",
@@ -2250,5 +2263,5 @@
       "scale": "large"
     }
   ],
-  "updated_at": "2026-12-22T06:25:32Z"
+  "updated_at": "2026-12-23T06:20:18Z"
 }
