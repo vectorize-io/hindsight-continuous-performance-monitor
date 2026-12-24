@@ -1,6 +1,20 @@
 {
   "runs": [
     {
+      "sha": "fc7ea87f381ddba852e4038da6d8fb1539415ec7",
+      "short_sha": "fc7ea87f",
+      "subject": "docs(extensions): document the new operation validator hooks (#7853)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-23T16:02:23-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/fc7ea87f381ddba852e4038da6d8fb1539415ec7",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7853",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/51522650965",
+      "data_file": "data/obs/20261224T061254Z-fc7ea87f.json",
+      "timestamp": "2026-12-24T06:12:50.846402+00:00",
+      "overall_duplication_rate": 0.04516129032258064,
+      "total_observations": 310
+    },
+    {
       "sha": "605f5a9b51ca84a01efe8785b1323ee8170b7ba4",
       "short_sha": "605f5a9b",
       "subject": "release(hermes): v2.1.3",
@@ -2885,5 +2899,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-23T06:12:58Z"
+  "updated_at": "2026-12-24T06:12:55Z"
 }
