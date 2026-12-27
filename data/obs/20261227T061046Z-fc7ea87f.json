@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-12-27T06:10:41.758810+00:00",
+  "overall_duplication_rate": 0.050955414012738856,
+  "duplication_threshold": 0.97,
+  "total_observations": 314,
+  "config": {
+    "llm_provider": "vertexai",
+    "llm_model": "google/gemini-2.5-flash-lite",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "near_thresholds": [
+      0.97,
+      0.92
+    ],
+    "fraction": 1.0
+  },
+  "documents": [
+    {
+      "name": "hermes_session_2026-05-15_en.txt",
+      "facts": 597,
+      "facts_consolidated": 597,
+      "facts_covered": 593,
+      "facts_skipped": 4,
+      "observations": 314,
+      "avg_sources_per_obs": 2.4,
+      "exact_duplicate_groups": 12,
+      "exact_redundant": 13,
+      "near": [
+        {
+          "threshold": 0.97,
+          "duplicate_clusters": 15,
+          "redundant_observations": 16,
+          "duplication_rate": 0.050955414012738856
+        },
+        {
+          "threshold": 0.92,
+          "duplicate_clusters": 23,
+          "redundant_observations": 27,
+          "duplication_rate": 0.08598726114649681
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "total_observations": 314,
+    "total_exact_redundant": 13,
+    "overall_duplication_rate": 0.050955414012738856,
+    "overall_exact_rate": 0.041401273885350316,
+    "by_threshold": {
+      "0.97": {
+        "redundant_observations": 16
+      },
+      "0.92": {
+        "redundant_observations": 27
+      }
+    }
+  },
+  "commit": {
+    "sha": "fc7ea87f381ddba852e4038da6d8fb1539415ec7",
+    "short_sha": "fc7ea87f",
+    "subject": "docs(extensions): document the new operation validator hooks (#7853)",
+    "author": "Chris Bartholomew",
+    "author_date": "2026-12-23T16:02:23-05:00",
+    "url": "https://github.com/vectorize-io/hindsight/commit/fc7ea87f381ddba852e4038da6d8fb1539415ec7",
+    "pr_number": 7853,
+    "pr_url": "https://github.com/vectorize-io/hindsight/pull/7853"
+  },
+  "workflow_run": {
+    "id": "52066058211",
+    "url": "https://github.com/hindsightai/hindsight/actions/runs/52066058211"
+  }
+}
