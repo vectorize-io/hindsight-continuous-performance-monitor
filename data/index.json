@@ -8,6 +8,19 @@
       "author_date": "2026-12-23T16:02:23-05:00",
       "commit_url": "https://github.com/vectorize-io/hindsight/commit/fc7ea87f381ddba852e4038da6d8fb1539415ec7",
       "pr_url": "https://github.com/vectorize-io/hindsight/pull/7853",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/52235967201",
+      "data_file": "data/20261228T062048Z-fc7ea87f.json",
+      "timestamp": "2026-12-28T06:01:39.593059+00:00",
+      "scale": "large"
+    },
+    {
+      "sha": "fc7ea87f381ddba852e4038da6d8fb1539415ec7",
+      "short_sha": "fc7ea87f",
+      "subject": "docs(extensions): document the new operation validator hooks (#7853)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-23T16:02:23-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/fc7ea87f381ddba852e4038da6d8fb1539415ec7",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7853",
       "run_url": "https://github.com/hindsightai/hindsight/actions/runs/52066058211",
       "data_file": "data/20261227T062707Z-fc7ea87f.json",
       "timestamp": "2026-12-27T06:01:25.531728+00:00",
@@ -2315,5 +2328,5 @@
       "scale": "large"
     }
   ],
-  "updated_at": "2026-12-27T06:27:07Z"
+  "updated_at": "2026-12-28T06:20:49Z"
 }
