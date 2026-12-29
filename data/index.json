@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "sha": "f96517530ee95852d5a47dcee320c6f61d1c493a",
+      "short_sha": "f9651753",
+      "subject": "chore(deps): replace orjson with pydantic_core (#7938)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-28T16:22:35-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/f96517530ee95852d5a47dcee320c6f61d1c493a",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7938",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/52460889039",
+      "data_file": "data/20261229T062607Z-f9651753.json",
+      "timestamp": "2026-12-29T06:04:16.714805+00:00",
+      "scale": "large"
+    },
+    {
       "sha": "fc7ea87f381ddba852e4038da6d8fb1539415ec7",
       "short_sha": "fc7ea87f",
       "subject": "docs(extensions): document the new operation validator hooks (#7853)",
@@ -2328,5 +2341,5 @@
       "scale": "large"
     }
   ],
-  "updated_at": "2026-12-28T06:20:49Z"
+  "updated_at": "2026-12-29T06:26:07Z"
 }
