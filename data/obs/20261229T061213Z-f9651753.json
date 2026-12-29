@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-12-29T06:12:09.021044+00:00",
+  "overall_duplication_rate": 0.04240282685512368,
+  "duplication_threshold": 0.97,
+  "total_observations": 283,
+  "config": {
+    "llm_provider": "vertexai",
+    "llm_model": "google/gemini-2.5-flash-lite",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "near_thresholds": [
+      0.97,
+      0.92
+    ],
+    "fraction": 1.0
+  },
+  "documents": [
+    {
+      "name": "hermes_session_2026-05-15_en.txt",
+      "facts": 626,
+      "facts_consolidated": 626,
+      "facts_covered": 610,
+      "facts_skipped": 16,
+      "observations": 283,
+      "avg_sources_per_obs": 2.5,
+      "exact_duplicate_groups": 10,
+      "exact_redundant": 10,
+      "near": [
+        {
+          "threshold": 0.97,
+          "duplicate_clusters": 12,
+          "redundant_observations": 12,
+          "duplication_rate": 0.04240282685512368
+        },
+        {
+          "threshold": 0.92,
+          "duplicate_clusters": 14,
+          "redundant_observations": 16,
+          "duplication_rate": 0.05653710247349823
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "total_observations": 283,
+    "total_exact_redundant": 10,
+    "overall_duplication_rate": 0.04240282685512368,
+    "overall_exact_rate": 0.0353356890459364,
+    "by_threshold": {
+      "0.97": {
+        "redundant_observations": 12
+      },
+      "0.92": {
+        "redundant_observations": 16
+      }
+    }
+  },
+  "commit": {
+    "sha": "f96517530ee95852d5a47dcee320c6f61d1c493a",
+    "short_sha": "f9651753",
+    "subject": "chore(deps): replace orjson with pydantic_core (#7938)",
+    "author": "Chris Bartholomew",
+    "author_date": "2026-12-28T16:22:35-05:00",
+    "url": "https://github.com/vectorize-io/hindsight/commit/f96517530ee95852d5a47dcee320c6f61d1c493a",
+    "pr_number": 7938,
+    "pr_url": "https://github.com/vectorize-io/hindsight/pull/7938"
+  },
+  "workflow_run": {
+    "id": "52460889039",
+    "url": "https://github.com/hindsightai/hindsight/actions/runs/52460889039"
+  }
+}
