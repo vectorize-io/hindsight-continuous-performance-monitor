@@ -8,6 +8,20 @@
       "author_date": "2026-12-28T16:22:35-05:00",
       "commit_url": "https://github.com/vectorize-io/hindsight/commit/f96517530ee95852d5a47dcee320c6f61d1c493a",
       "pr_url": "https://github.com/vectorize-io/hindsight/pull/7938",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/52691159298",
+      "data_file": "data/obs/20261230T061019Z-f9651753.json",
+      "timestamp": "2026-12-30T06:10:15.434647+00:00",
+      "overall_duplication_rate": 0.03951367781155015,
+      "total_observations": 329
+    },
+    {
+      "sha": "f96517530ee95852d5a47dcee320c6f61d1c493a",
+      "short_sha": "f9651753",
+      "subject": "chore(deps): replace orjson with pydantic_core (#7938)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-28T16:22:35-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/f96517530ee95852d5a47dcee320c6f61d1c493a",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7938",
       "run_url": "https://github.com/hindsightai/hindsight/actions/runs/52460889039",
       "data_file": "data/obs/20261229T061213Z-f9651753.json",
       "timestamp": "2026-12-29T06:12:09.021044+00:00",
@@ -2969,5 +2983,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2026-12-29T06:12:14Z"
+  "updated_at": "2026-12-30T06:10:20Z"
 }

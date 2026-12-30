@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-12-30T06:10:15.434647+00:00",
+  "overall_duplication_rate": 0.03951367781155015,
+  "duplication_threshold": 0.97,
+  "total_observations": 329,
+  "config": {
+    "llm_provider": "vertexai",
+    "llm_model": "google/gemini-2.5-flash-lite",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "near_thresholds": [
+      0.97,
+      0.92
+    ],
+    "fraction": 1.0
+  },
+  "documents": [
+    {
+      "name": "hermes_session_2026-05-15_en.txt",
+      "facts": 649,
+      "facts_consolidated": 649,
+      "facts_covered": 643,
+      "facts_skipped": 6,
+      "observations": 329,
+      "avg_sources_per_obs": 2.5,
+      "exact_duplicate_groups": 8,
+      "exact_redundant": 9,
+      "near": [
+        {
+          "threshold": 0.97,
+          "duplicate_clusters": 11,
+          "redundant_observations": 13,
+          "duplication_rate": 0.03951367781155015
+        },
+        {
+          "threshold": 0.92,
+          "duplicate_clusters": 23,
+          "redundant_observations": 26,
+          "duplication_rate": 0.0790273556231003
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "total_observations": 329,
+    "total_exact_redundant": 9,
+    "overall_duplication_rate": 0.03951367781155015,
+    "overall_exact_rate": 0.02735562310030395,
+    "by_threshold": {
+      "0.97": {
+        "redundant_observations": 13
+      },
+      "0.92": {
+        "redundant_observations": 26
+      }
+    }
+  },
+  "commit": {
+    "sha": "f96517530ee95852d5a47dcee320c6f61d1c493a",
+    "short_sha": "f9651753",
+    "subject": "chore(deps): replace orjson with pydantic_core (#7938)",
+    "author": "Chris Bartholomew",
+    "author_date": "2026-12-28T16:22:35-05:00",
+    "url": "https://github.com/vectorize-io/hindsight/commit/f96517530ee95852d5a47dcee320c6f61d1c493a",
+    "pr_number": 7938,
+    "pr_url": "https://github.com/vectorize-io/hindsight/pull/7938"
+  },
+  "workflow_run": {
+    "id": "52691159298",
+    "url": "https://github.com/hindsightai/hindsight/actions/runs/52691159298"
+  }
+}
