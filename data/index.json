@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "sha": "37c5a45dd2dcba511d8e00ac9e5bf76522b60e58",
+      "short_sha": "37c5a45d",
+      "subject": "perf(worker): let startup recovery skip schemas with nothing to recover (#7961)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-30T16:54:12-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/37c5a45dd2dcba511d8e00ac9e5bf76522b60e58",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7961",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/52912596799",
+      "data_file": "data/20261231T062343Z-37c5a45d.json",
+      "timestamp": "2026-12-31T06:01:58.864582+00:00",
+      "scale": "large"
+    },
+    {
       "sha": "f96517530ee95852d5a47dcee320c6f61d1c493a",
       "short_sha": "f9651753",
       "subject": "chore(deps): replace orjson with pydantic_core (#7938)",
@@ -2354,5 +2367,5 @@
       "scale": "large"
     }
   ],
-  "updated_at": "2026-12-30T06:27:23Z"
+  "updated_at": "2026-12-31T06:23:44Z"
 }
