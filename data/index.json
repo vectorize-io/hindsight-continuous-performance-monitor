@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "sha": "14fb5c5b0eb5cb9adf256fa2766f7d4327af6dac",
+      "short_sha": "14fb5c5b",
+      "subject": "chore(deps): lock root workspace for Python 3.11.5+ to drop soupsieve 2.10 (#7965)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-31T16:23:56-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/14fb5c5b0eb5cb9adf256fa2766f7d4327af6dac",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7965",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/53097818399",
+      "data_file": "data/20270101T062545Z-14fb5c5b.json",
+      "timestamp": "2027-01-01T06:04:37.983666+00:00",
+      "scale": "large"
+    },
+    {
       "sha": "37c5a45dd2dcba511d8e00ac9e5bf76522b60e58",
       "short_sha": "37c5a45d",
       "subject": "perf(worker): let startup recovery skip schemas with nothing to recover (#7961)",
@@ -2367,5 +2380,5 @@
       "scale": "large"
     }
   ],
-  "updated_at": "2026-12-31T06:23:44Z"
+  "updated_at": "2027-01-01T06:25:46Z"
 }
