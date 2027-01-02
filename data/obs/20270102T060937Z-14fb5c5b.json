@@ -1,0 +1,71 @@
+{
+  "timestamp": "2027-01-02T06:09:33.341016+00:00",
+  "overall_duplication_rate": 0.039886039886039885,
+  "duplication_threshold": 0.97,
+  "total_observations": 351,
+  "config": {
+    "llm_provider": "vertexai",
+    "llm_model": "google/gemini-2.5-flash-lite",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "near_thresholds": [
+      0.97,
+      0.92
+    ],
+    "fraction": 1.0
+  },
+  "documents": [
+    {
+      "name": "hermes_session_2026-05-15_en.txt",
+      "facts": 626,
+      "facts_consolidated": 626,
+      "facts_covered": 621,
+      "facts_skipped": 5,
+      "observations": 351,
+      "avg_sources_per_obs": 2.3,
+      "exact_duplicate_groups": 9,
+      "exact_redundant": 10,
+      "near": [
+        {
+          "threshold": 0.97,
+          "duplicate_clusters": 13,
+          "redundant_observations": 14,
+          "duplication_rate": 0.039886039886039885
+        },
+        {
+          "threshold": 0.92,
+          "duplicate_clusters": 26,
+          "redundant_observations": 30,
+          "duplication_rate": 0.08547008547008547
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "total_observations": 351,
+    "total_exact_redundant": 10,
+    "overall_duplication_rate": 0.039886039886039885,
+    "overall_exact_rate": 0.02849002849002849,
+    "by_threshold": {
+      "0.97": {
+        "redundant_observations": 14
+      },
+      "0.92": {
+        "redundant_observations": 30
+      }
+    }
+  },
+  "commit": {
+    "sha": "14fb5c5b0eb5cb9adf256fa2766f7d4327af6dac",
+    "short_sha": "14fb5c5b",
+    "subject": "chore(deps): lock root workspace for Python 3.11.5+ to drop soupsieve 2.10 (#7965)",
+    "author": "Chris Bartholomew",
+    "author_date": "2026-12-31T16:23:56-05:00",
+    "url": "https://github.com/vectorize-io/hindsight/commit/14fb5c5b0eb5cb9adf256fa2766f7d4327af6dac",
+    "pr_number": 7965,
+    "pr_url": "https://github.com/vectorize-io/hindsight/pull/7965"
+  },
+  "workflow_run": {
+    "id": "53257385059",
+    "url": "https://github.com/hindsightai/hindsight/actions/runs/53257385059"
+  }
+}

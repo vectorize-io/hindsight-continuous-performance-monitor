@@ -8,6 +8,20 @@
       "author_date": "2026-12-31T16:23:56-05:00",
       "commit_url": "https://github.com/vectorize-io/hindsight/commit/14fb5c5b0eb5cb9adf256fa2766f7d4327af6dac",
       "pr_url": "https://github.com/vectorize-io/hindsight/pull/7965",
+      "run_url": "https://github.com/hindsightai/hindsight/actions/runs/53257385059",
+      "data_file": "data/obs/20270102T060937Z-14fb5c5b.json",
+      "timestamp": "2027-01-02T06:09:33.341016+00:00",
+      "overall_duplication_rate": 0.039886039886039885,
+      "total_observations": 351
+    },
+    {
+      "sha": "14fb5c5b0eb5cb9adf256fa2766f7d4327af6dac",
+      "short_sha": "14fb5c5b",
+      "subject": "chore(deps): lock root workspace for Python 3.11.5+ to drop soupsieve 2.10 (#7965)",
+      "author": "Chris Bartholomew",
+      "author_date": "2026-12-31T16:23:56-05:00",
+      "commit_url": "https://github.com/vectorize-io/hindsight/commit/14fb5c5b0eb5cb9adf256fa2766f7d4327af6dac",
+      "pr_url": "https://github.com/vectorize-io/hindsight/pull/7965",
       "run_url": "https://github.com/hindsightai/hindsight/actions/runs/53097818399",
       "data_file": "data/obs/20270101T061342Z-14fb5c5b.json",
       "timestamp": "2027-01-01T06:13:38.827864+00:00",
@@ -3011,5 +3025,5 @@
       "total_observations": 11
     }
   ],
-  "updated_at": "2027-01-01T06:13:42Z"
+  "updated_at": "2027-01-02T06:09:38Z"
 }
